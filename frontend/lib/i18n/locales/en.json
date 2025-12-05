@@ -1,0 +1,63 @@
+{
+  "common": {
+    "welcome": "Welcome",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "settings": "Settings",
+    "language": "Language"
+  },
+  "home": {
+    "title": "Inclusive Education for All",
+    "subtitle": "Empowering children with special needs through innovative technology",
+    "description": "A comprehensive platform designed to support children with special educational needs in Tunisia, promoting quality education and reducing inequalities.",
+    "cta": "Get Started",
+    "learnMore": "Learn More",
+    "sdg4": "Quality Education",
+    "sdg10": "Reduced Inequalities",
+    "quote": "Education is the most powerful weapon which you can use to change the world.",
+    "features": {
+      "title": "Key Features",
+      "personalized": "Personalized Learning",
+      "ai": "AI-Powered Analysis",
+      "accessible": "Fully Accessible",
+      "bilingual": "Bilingual Support"
+    }
+  },
+  "auth": {
+    "email": "Email",
+    "password": "Password",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "phone": "Phone",
+    "role": "Role",
+    "parent": "Parent",
+    "teacher": "Teacher",
+    "forgotPassword": "Forgot Password?"
+  },
+  "dashboard": {
+    "child": {
+      "title": "My Learning Space",
+      "progress": "Progress",
+      "games": "Games",
+      "achievements": "Achievements"
+    },
+    "parent": {
+      "title": "Parent Dashboard",
+      "children": "Children",
+      "progress": "Progress Overview",
+      "exams": "Exams",
+      "insights": "AI Insights"
+    },
+    "teacher": {
+      "title": "Teacher Dashboard",
+      "students": "Students",
+      "classes": "Classes",
+      "exams": "Exams",
+      "analytics": "Analytics"
+    }
+  }
+}
+
